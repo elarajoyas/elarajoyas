@@ -1,0 +1,13 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "tipo": "anillo",
+      "nombre": "",
+      "material": "",
+      "tamaño": "",
+      "precio": 0,
+      "foto": ""
+    }
+  ]
+}
